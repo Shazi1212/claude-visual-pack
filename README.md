@@ -1,5 +1,7 @@
 # The VISUAL pack: Claude drew a video from a song
 
+![A yellow dot jumps from rooftop to rooftop on the beat](demo.webp)
+
 Give it a song. One Python file listens for every kick, clap and hi-hat. A second one turns each hit into a move in a little story: a dot walks home, climbs on the build, leaps at the drop and dances over the rooftops, and nothing is placed by hand.
 
 From the "Can You Trust AI?" reel *Claude drew a video from a song*.
